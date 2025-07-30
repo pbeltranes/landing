@@ -1,11 +1,13 @@
+"use client"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Instagram, Twitter, Linkedin, Github, Mail, Globe } from "lucide-react"
+import { Instagram, Linkedin, Github, Mail, Globe } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import type { Person, WithContext } from "schema-dts"
 
 export default function Component() {
+
   // JSON-LD Structured Data
   const jsonLd: WithContext<Person> = {
     "@context": "https://schema.org",
